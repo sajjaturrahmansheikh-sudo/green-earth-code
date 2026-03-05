@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.btn-primary{
+    background:#49DC7F;
+    color: #fff;
+}
